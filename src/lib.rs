@@ -1,5 +1,11 @@
 //! SigmaOS-bazel — backend-dispatch library.
+//!
+//! Plus a BUILD-file parser for the Starlark declarative subset:
+//! load()/package()/exports_files(), rule calls with typed attrs,
+//! glob()/select()/Label() values, and dep extraction.
 #![forbid(unsafe_code)]
+
+pub mod buildfile;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
