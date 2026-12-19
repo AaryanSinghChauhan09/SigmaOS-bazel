@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bazel-maintenance
-description: Maintain SigmaOS-bazel (system): Bazel
+description: "Maintain SigmaOS-bazel (system): Bazel"
 ---
 
 # SigmaOS-bazel Maintenance & Parity Skill
