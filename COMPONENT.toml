@@ -3,7 +3,7 @@ name = "SigmaOS-bazel"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Bazel"
+description = "Bazel BUILD-file parser (Starlark subset) plus backend dispatch"
 upstream = []
 
 [contract]
