@@ -7,7 +7,7 @@ description = "Bazel BUILD-file parser (Starlark subset) plus backend dispatch"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-bazel"]
 depends_on = []
 
 [maturity]
