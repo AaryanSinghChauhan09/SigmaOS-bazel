@@ -4,7 +4,7 @@ Bazel
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-bazel`
 - **Maturity:** Implemented
 - **Language:** rust
 
