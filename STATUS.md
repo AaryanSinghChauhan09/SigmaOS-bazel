@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Bazel
+- **Description:** Bazel BUILD-file parser (Starlark subset) plus backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bazel` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
