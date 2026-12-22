@@ -3,7 +3,7 @@ name = "SigmaOS-bazel"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS bazel component - development"
+description = "Bazel BUILD-file parser (Starlark subset) plus backend dispatch"
 
 [lib]
 name = "bazel"
